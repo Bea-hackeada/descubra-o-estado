@@ -1,0 +1,42 @@
+*{
+  margin: 0;  
+  padding: 0;
+  border: 0;
+  box-sizing: border-box;
+}
+
+main{
+width: 100vw;
+height: 100vh;
+justify-content: center;
+align-items: center;
+display: flex;
+background-image: url("assets/inferno.jpg");
+background-size: cover;
+background-position: 30%;
+}
+
+
+.mainContainer{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.container{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    color: aliceblue;
+}
+
+.informacoes{
+  width: 50vw;
+  height: 50vh;
+  justify-content: center;
+  align-items: center;
+  display: flex;
+  background-position: 30%;
+}
